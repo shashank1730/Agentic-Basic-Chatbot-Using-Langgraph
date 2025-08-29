@@ -36,9 +36,3 @@ class LoadStreamlitUI:
             self.user_controls["selected_usecase"]=st.selectbox("Select Usecases",usecase_options)
 
         return self.user_controls
-        
-
-
-
-
-
